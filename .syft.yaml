@@ -1,0 +1,7 @@
+# Switches on the central SBOM generation of the release pipeline (Variant 1,
+# see baltech-ag/ci-scripts sbom/README.md). Plain Syft configuration.
+#
+# No settings needed: the generator does not scan the folder, it only reads the
+# runtime dependencies from uv.lock (without dev group and without the optional
+# "aes" extra). Tests, appnotes and tooling are therefore never part of the SBOM.
+# package.json is the manifest of MicroPython's package manager (mip), not npm.
