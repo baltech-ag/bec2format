@@ -1,0 +1,9 @@
+# bec2format is a library installed from its git tag (pip/uv/mip); it does not
+# bundle a Python runtime
+python-runtime: false
+
+# main component of the SBOM: bec2format itself
+product:
+  type: library
+  license: MIT
+  purl: pkg:github/baltech-ag/bec2format@v{version}
